@@ -1,0 +1,9 @@
+opencv-python>=4.5.0
+numpy>=1.20.0
+Pillow>=8.0.0
+
+# Optional: OCR engine (will download models on first run)
+# easyocr>=1.6.0
+
+# Optional: PDF processing
+# PyMuPDF>=1.20.0
